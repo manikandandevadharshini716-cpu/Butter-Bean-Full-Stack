@@ -1,5 +1,4 @@
-
-# ShopEase - Project Rules
+# Butter Bean - Project Rules
 
 ## 1. Development Approach
 - Work in small, manageable steps.
@@ -21,4 +20,4 @@
 - Never commit passwords, API keys or secrets.
 - Store sensitive values in environment variables.
 - Keep `.env` out of Git.
-- Use `.env.example` to document required environment variables.
+- Use `.env
